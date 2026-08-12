@@ -1,0 +1,36 @@
+{
+  "ticker": "INTC",
+  "name": "Intel Corporation",
+  "currentPrice": 119,
+  "dilutedShares": 4330000000,
+  "fcfHistory": [
+    { "year": 2020, "value": 21100000000 },
+    { "year": 2021, "value": 11200000000 },
+    { "year": 2022, "value": -9400000000 },
+    { "year": 2023, "value": -14300000000 },
+    { "year": 2024, "value": -15600000000 }
+  ],
+  "netIncomeHistory": [
+    { "year": 2020, "value": 20900000000 },
+    { "year": 2021, "value": 19900000000 },
+    { "year": 2022, "value": 8000000000 },
+    { "year": 2023, "value": 1700000000 },
+    { "year": 2024, "value": -18800000000 }
+  ],
+  "revenueHistory": [
+    { "year": 2020, "value": 77900000000 },
+    { "year": 2021, "value": 79000000000 },
+    { "year": 2022, "value": 63100000000 },
+    { "year": 2023, "value": 54200000000 },
+    { "year": 2024, "value": 53100000000 }
+  ],
+  "bookValueEquity": 99300000000,
+  "netCash": -28000000000,
+  "meanPE": 12.0,
+  "meanPS": 2.5,
+  "meanPB": 2.2,
+  "multipleLookbackYears": 10,
+  "asOf": "2024-12-31",
+  "verified": false,
+  "notes": "PLACEHOLDER FIGURES — approximate, from memory, not pulled from filings. currentPrice in particular is a stand-in. Replace every field from Intel's 10-K and a live quote before drawing any conclusion. This file exists to exercise the models, not to value Intel."
+}

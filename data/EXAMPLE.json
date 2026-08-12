@@ -1,0 +1,36 @@
+{
+  "ticker": "EXMPL",
+  "name": "Example Co (fictional)",
+  "currentPrice": 72,
+  "dilutedShares": 1000000000,
+  "fcfHistory": [
+    { "year": 2020, "value": 3000000000 },
+    { "year": 2021, "value": 3300000000 },
+    { "year": 2022, "value": 3500000000 },
+    { "year": 2023, "value": 3900000000 },
+    { "year": 2024, "value": 4200000000 }
+  ],
+  "netIncomeHistory": [
+    { "year": 2020, "value": 2900000000 },
+    { "year": 2021, "value": 3100000000 },
+    { "year": 2022, "value": 3300000000 },
+    { "year": 2023, "value": 3700000000 },
+    { "year": 2024, "value": 4000000000 }
+  ],
+  "revenueHistory": [
+    { "year": 2020, "value": 20000000000 },
+    { "year": 2021, "value": 21800000000 },
+    { "year": 2022, "value": 23500000000 },
+    { "year": 2023, "value": 25900000000 },
+    { "year": 2024, "value": 28000000000 }
+  ],
+  "bookValueEquity": 18000000000,
+  "netCash": 2000000000,
+  "meanPE": 22.0,
+  "meanPS": 3.4,
+  "meanPB": 5.5,
+  "multipleLookbackYears": 10,
+  "asOf": "2024-12-31",
+  "verified": false,
+  "notes": "A fictional company, invented to exercise the models. Steadily profitable with positive free cash flow, so every model in the bank returns a number and the sensitivity grid straddles fair value. Not a real business and not investment guidance — replace it with a company you care about."
+}
